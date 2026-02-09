@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Odoo
+.odoo
+*.log
+
+# Docker
+.env
+postgres-data/
+odoo-data/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

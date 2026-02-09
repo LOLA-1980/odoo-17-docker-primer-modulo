@@ -1,0 +1,13 @@
+<odoo>
+    <!-- MENÚ RAÍZ COMO APP -->
+    <menuitem id="menu_mi_primer_modulo_root"
+              name="Mi Primer Módulo"
+              sequence="10"
+              web_icon="mi_primer_modulo,static/description/icon.png"/>
+
+    <!-- SUBMENÚ -->
+    <menuitem id="menu_contactos"
+              name="Contactos"
+              parent="menu_mi_primer_modulo_root"
+              action="action_contacto"/>
+</odoo>

@@ -1,0 +1,7 @@
+<odoo>
+    <record id="action_contacto" model="ir.actions.act_window">
+        <field name="name">Contactos</field>
+        <field name="res_model">mi.contacto</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+</odoo>
